@@ -18,7 +18,31 @@
         "build": 12,
         "icon": "icons/google_play.png",
         "url": "",
-        "enabled": false
+        "enabled": true
+      },
+      {
+        "id": "galaxy_store",
+        "name": "Galaxy Store",
+        "build": 12,
+        "icon": "icons/galaxy_store.png",
+        "url": "",
+        "enabled": true
+      },
+      {
+        "id": "uptodown",
+        "name": "Uptodown",
+        "build": 12,
+        "icon": "icons/uptodown.png",
+        "url": "",
+        "enabled": true
+      },
+      {
+        "id": "direct",
+        "name": "Direct Download",
+        "build": 12,
+        "icon": "icons/direct.png",
+        "url": "",
+        "enabled": true
       }
     ]
   }
