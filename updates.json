@@ -1,9 +1,25 @@
 {
   "app.noorsalati.aboodedc": {
-    "version": "1.0.0",
-    "build": 1,
+    "version": "1.2.0",
+    "build": 12,
     "min_build": 1,
-    "update_url": "",
-    "changelog": ""
+    "stores": [
+      {
+        "id": "appgallery",
+        "name": "AppGallery",
+        "build": 12,
+        "icon": "icons/appgallery.png",
+        "url": "",
+        "enabled": true
+      },
+      {
+        "id": "google_play",
+        "name": "Google Play",
+        "build": 12,
+        "icon": "icons/google_play.png",
+        "url": "",
+        "enabled": false
+      }
+    ]
   }
 }
