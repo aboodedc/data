@@ -1,3 +1,9 @@
 {
-  "app.noorsalati.aboodedc":"1.0.0"
+  "app.noorsalati.aboodedc": {
+    "version": "1.0.0",
+    "build": 1,
+    "min_build": 1,
+    "update_url": "",
+    "changelog": ""
+  }
 }
