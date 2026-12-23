@@ -1,7 +1,7 @@
 {
   "app.noorsalati.aboodedc": {
-    "version": "1.2.0",
-    "build": 12,
+    "version": "0.9.0",
+    "build": 2,
     "min_build": 1,
     "stores": [
       {
